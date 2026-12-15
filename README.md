@@ -1,4 +1,4 @@
-﻿![.NET CI](https://github.com)
+﻿[![.NET CI](https://github.com/Danilkapro2007/git-exam-v1-gorodilov/actions/workflows/ci.yml/badge.svg)](https://github.com/Danilkapro2007/git-exam-v1-gorodilov/actions/workflows/ci.yml)
 
 # TodoApp
 
