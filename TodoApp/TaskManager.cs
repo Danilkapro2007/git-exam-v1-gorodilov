@@ -30,5 +30,14 @@ public class TaskManager
         return task;
     }
 
+    public void MarkDone(int id)
+    {
+        var task = _tasks.FirstOrDefault(t => t.Id == id);
+        if (task is null)
+            throw new ArgumentException($"Task with id {id} not found", nameof(id));
+
+        task.Done = true;
+    }
+
     public IReadOnlyList<Task> GetAll() => _tasks;
 }
