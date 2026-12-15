@@ -6,5 +6,5 @@
 
 ## Запуск
 
-dotnet build TodoApp
-dotnet run --project TodoApp
+- Сборка: `dotnet build TodoApp`
+- Запуск: `dotnet run --project TodoApp`
